@@ -3,25 +3,25 @@
 | Name | Contents |
 | --- | --- |
 | Scope | `font` |
-| Package | `com.android.settings` |
-| Source | System ROM |
-| Process | `com.android.settings` |
 | Language | English · [简体中文](Fonts-zh) |
+
+| AppName | Package | Verified Version |
+| --- | --- | --- |
+| Settings | `com.android.settings` | 17.0.0 |
 
 ---
 
 ## Features
 
-- **Font Sideloading**: Import local `.ttf` / `.otf` font files directly into the system font list.
-- **Card Replacement**: Replaces the stock "More fonts" theme-store entry card in Settings with imported font cards.
-- **Instant System Application**: Applies fonts directly through ColorOS's system font manager service without root reboots.
-- **Integrity Validation**: Verifies font header integrity and rejects malformed files before importing.
+- **Custom Font Configuration**: Shows imported fonts and the realOS font manager card in the Settings font page; turning it off only hides realOS entries — the library and current font stay unchanged.
+- **Font Management**: Import local TTF/OTF files into the system font list with header integrity validation; apply through the system font manager without reboot.
+- **Hide Theme-Store Font Entry**: Hides the theme-store "More fonts" card on the Settings font page.
 
 ---
 
 ## Notes
 
-- TTC/WOFF formats are not supported by the underlying Android font rasterizer; use standard TTF or OTF.
+- TTC/WOFF formats are not supported; use standard TTF or OTF.
 
 ---
 

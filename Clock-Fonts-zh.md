@@ -3,24 +3,30 @@
 | 项目 | 内容 |
 | --- | --- |
 | 模块标识 | `clockfont` |
-| 应用包名 | `com.oplus.aod` · `com.oplus.wallpapers` · `com.android.systemui` |
-| 应用来源 | 系统内置 |
-| 作用进程 | `com.oplus.aod` · `com.android.systemui` |
 | 文档语言 | [English](Clock-Fonts) · 简体中文 |
 
+| 应用名称 | 包名 | 已验证版本 |
+| --- | --- | --- |
+| 壁纸 | `com.oplus.wallpapers` | 17.04.0063 |
+| 系统界面 | `com.android.systemui` | 17.99.02 |
+| 系统桌面 | `com.android.launcher` | 17.6.3 |
+| 息屏显示 | `com.oplus.aod` | 17.001.0024 |
 ---
 
 ## 功能
 
-*Custom Fixed/Flex Fonts?*
-
-*Staging*
+- **自定义 Fixed/Flex 时钟字体**：导入 TTF 时钟字体；Fixed 为连续权重轴，Flex 额外要求 HGHT 1–1000 轴。
+- **权重调节**：已导入字体可调权重。
+- **系统时钟**：状态栏与通知中心时钟使用已应用的时钟字体。
+- **隐藏字体**：移除字体仅从列表隐藏，时钟仍可继续渲染；可在「隐藏」中恢复或永久删除。
 
 ---
 
 ## 注意事项
 
-nop
+- 导入后重新打开时钟字体面板。
+- 永久删除会删字体文件，在用的时钟回退默认字体。
+- 控制中心时钟不变；改动未生效时重启时钟字体宿主进程。
 
 ---
 

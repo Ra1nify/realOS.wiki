@@ -3,16 +3,16 @@
 | Name | Contents |
 | --- | --- |
 | Scope | `wallet` |
-| Package | `com.finshell.wallet` |
-| Source | OPPO App Market / System ROM |
-| Process | `com.finshell.wallet` |
 | Language | English · [简体中文](Wallet-zh) |
 
+| AppName | Package | Verified Version |
+| --- | --- | --- |
+| Wallet | `com.finshell.wallet` | [5.53.0](https://t.me/colorapkshare/8282) |
 ---
 
 ## Features
 
-- **Custom Card Faces**: Replace default transit cards skins with custom local images.
+- **Non-NFC Card Customization**: Customize cover and name for transit and bank cards; official customization covers simulated NFC door cards only.
 
 ---
 

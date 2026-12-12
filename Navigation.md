@@ -1,27 +1,29 @@
-# Navigation & Gestures
+# System Navigation
 
 | Name | Contents |
 | --- | --- |
 | Scope | `navigation` |
-| Package | `com.android.systemui` · `com.android.settings` |
-| Source | System ROM |
-| Process | `com.android.systemui` · `com.android.settings` |
 | Language | English · [简体中文](Navigation-zh) |
 
+| AppName | Package | Verified Version |
+| --- | --- | --- |
+| System UI | `com.android.systemui` | 17.99.02 |
+| Settings | `com.android.settings` | 17.0.0 |
 ---
 
 ## Features
 
-- **Navbar Icon Replacement**: Customizable navigation button styles (Dot arrow without stem, Dot arrow with stem, Solid triangle, Triangle outline, Custom PNG icon import).
-- **Droplet & Glow DIY**: Custom droplet ripple color, shadow tint/opacity, outline stroke color/width/alpha.
-- **Predictive Back Customization**: Enhanced predictive back visual indicators and edge gesture redirection.
-- **Settings Page Injection**: Directly injects the "Navigation Appearance" sub-page into ColorOS Settings (`com.android.settings`) with hot-reloading.
+- **Visual Tuning**: Navbar icon replacement (multiple styles, custom PNG import); droplet and glow customization (color, shadow tint/opacity, outline stroke); predictive back visual indicators.
+- **Haptic Tuning**: Haptic feedback tuning for navigation gestures.
+- **Logic Tuning**: Edge gesture redirection and predictive back behavior.
+- **Misc Tuning**: Fullscreen conflict handling and extra options.
 
 ---
 
 ## Notes
 
 - Changes apply instantaneously via cross-process SharedPreferences without restarting SystemUI.
+- The back action only triggers inside the active gesture zone; exclusion zones block it.
 
 ---
 
